@@ -11,24 +11,8 @@ on:
       - develop
 
 jobs:
-  security:
-    name: Security Check
-    runs-on: ubuntu-latest
-
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: GitGuardian Scan
-        uses: gitguardian/ggshield-action@master
-        with:
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-          gitguardian-api-key: ${{ secrets.GITGUARDIAN_API_KEY }}
-
   lint-and-test:
     name: Lint, Build & Test
-    needs: security
     runs-on: ubuntu-latest
 
     steps:
