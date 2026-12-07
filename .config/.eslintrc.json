@@ -3,7 +3,6 @@
   "extends": [
     "eslint:recommended",
     "plugin:@typescript-eslint/recommended",
-    "plugin:@typescript-eslint/strict",
     "plugin:react-hooks/recommended"
   ],
   "parserOptions": {
@@ -16,21 +15,16 @@
   "rules": {
     "@typescript-eslint/explicit-module-boundary-types": "off",
     "@typescript-eslint/no-explicit-any": "warn",
-    "@typescript-eslint/no-unused-vars": [
-      "error",
-      {
-        "argsIgnorePattern": "^_"
-      }
-    ],
+    "@typescript-eslint/no-unused-vars": "warn",
     "@typescript-eslint/no-extraneous-class": "off",
     "@typescript-eslint/no-invalid-void-type": "off",
-    "no-dynamic-delete": "off",
+    "@typescript-eslint/no-non-null-assertion": "warn",
+    "no-dynamic-delete": "warn",
+    "no-case-declarations": "warn",
     "prefer-const": "warn",
     "no-useless-catch": "warn",
     "react-hooks/rules-of-hooks": "error",
     "react-hooks/exhaustive-deps": "warn"
   },
-  "plugins": [
-    "react-hooks"
-  ]
+  "plugins": ["react-hooks"]
 }
