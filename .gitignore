@@ -11,3 +11,4 @@ yarn-debug.log*
 *.swo
 .env
 .env.local
+.github/workflows/gitguardian.yml
