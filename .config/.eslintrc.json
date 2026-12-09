@@ -19,7 +19,6 @@
     "@typescript-eslint/no-extraneous-class": "off",
     "@typescript-eslint/no-invalid-void-type": "off",
     "@typescript-eslint/no-non-null-assertion": "warn",
-    "no-dynamic-delete": "warn",
     "no-case-declarations": "warn",
     "prefer-const": "warn",
     "no-useless-catch": "warn",
