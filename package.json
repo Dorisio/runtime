@@ -41,7 +41,7 @@
     "lint": "eslint src --ext .ts,.tsx --config .config/.eslintrc.json",
     "type-check": "tsc --noEmit --project .config/tsconfig.json",
     "format": "prettier --write src --config .config/.prettierrc",
-    "test": "vitest run",
+    "test:run": "vitest run",
     "test:watch": "vitest",
     "docs": "typedoc --options .config/typedoc.json",
     "docs:build": "npm run docs"
